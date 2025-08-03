@@ -1,0 +1,165 @@
+@media (max-width:767px){ }
+@media (min-width:768px){ }
+
+@media (min-width:992px){ }
+
+@media (min-width:1200px){ }
+
+*{
+     padding: 0;
+     margin: 0;
+     color:white;
+     font-family: sans-serif;
+     text-transform: capitalize;
+
+    
+}
+body{
+     background-color: #001;
+     min-height: 100vh;
+}
+.body-contener{
+    display: flex;
+}
+.profile{
+    display: flex;
+    align-items:center;
+    gap:25px;
+    width: 90%;
+}
+.profile img {
+   display: flex;
+   width: 50px;
+   border-radius: 100%;
+   border: 3px white solid;
+}
+.menu-bar{
+    width: 60px;
+    background-color: #123;
+    height:calc(100vh - 40px) ;
+    padding: 20px;
+    overflow: hidden;
+    transition: 0.3s;
+    position: sticky;
+    top: 0;
+}
+.menu-bar:hover{
+    width: 200px;
+}
+
+ul {
+    list-style: none;
+    position: relative;
+    height: 100%;
+
+}
+ul li a{
+    display: block;
+    text-decoration: none;
+    margin: 10px 0;
+    padding: 10px 5px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap:40px;
+    transition: 0.1s ease;
+    
+}
+ul li a:hover, .active, .boxes .box:hover, td:hover{
+    background-color: #ffffff55;
+}
+ul a i{
+    margin-right: 0 0;
+}
+.log-out {
+    position: absolute;
+    bottom: 10%;
+    width: 100%;
+
+}
+.log-out a{
+    background-color: #a00;
+}
+
+ul li a i{
+    font-size: 30px;
+
+}
+.maincontent{
+     width: 100%;
+     margin: 10px;
+    
+}
+.dashboard-header{
+    background-color: rgb(66, 154, 241);
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.boxes{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+
+}
+.boxes .box{
+    background-color: #123;
+    height: 150px;
+    flex-basis: 150px;
+    flex-grow: 1;
+    border-radius: 8px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+.boxes .box i{
+    font-size: 40px;
+}
+.boxes .box .data{
+    text-align: center;
+}
+.boxes .box .data span{
+    font-size: 30px;
+}
+.product{
+    background-color: rgb(66, 154, 241);
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+table{
+    width: 100%;
+    text-align: center;
+    border-spacing:8px;
+}
+td, th{
+    background-color: #123;
+    height: 40px;
+    border-radius: 8px;
+
+}
+th {
+   background-color:rgb(66, 154, 241);    
+}
+.price, .count{
+    padding: 5px;
+    border-radius: 5px;
+}
+.price{
+    background-color: green;
+}
+.count{
+    background-color: gold;
+    color: black;
+}
